@@ -1,0 +1,6 @@
+pygad
+benchmark_functions
+opfunu==1.0.4
+scipy
+numpy
+matplotlib>=3.8
